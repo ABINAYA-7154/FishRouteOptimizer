@@ -1,0 +1,7 @@
+flask
+spacy
+matplotlib
+dateparser
+word2number
+requests
+python-dotenv
